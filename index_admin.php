@@ -365,13 +365,13 @@
         </a>
         <ul id="forms-nav" class="nav-content collapse " data-bs-parent="#sidebar-nav">
           <li>
-            <a href="forms-elements.html">
-              <i class="bi bi-circle"></i><span>Form Elements</span>
+            <a href="index_admin.php?page=registration_form">
+              <i class="bi bi-circle"></i><span>registration form</span>
             </a>
           </li>
           <li>
-            <a href="forms-layouts.html">
-              <i class="bi bi-circle"></i><span>Form Layouts</span>
+            <a href="index_admin.php?page=contact_form">
+              <i class="bi bi-circle"></i><span>contact form</span>
             </a>
           </li>
           <li>
@@ -387,28 +387,7 @@
         </ul>
       </li><!-- End Forms Nav -->
 
-      <li class="nav-item">
-        <a class="nav-link " data-bs-target="#tables-nav" data-bs-toggle="collapse" href="#">
-          <i class="bi bi-layout-text-window-reverse"></i><span>Tables</span><i class="bi bi-chevron-down ms-auto"></i>
-        </a>
-        <ul id="tables-nav" class="nav-content collapse show" data-bs-parent="#sidebar-nav">
-          <li>
-            <a href="tables-general.html">
-              <i class="bi bi-circle"></i><span>General Tables</span>
-            </a>
-          </li>
-          <li>
-            <a href="index_admin.php?page=registration_form" class="active">
-              <i class="bi bi-circle"></i><span>Registration Form</span>
-            </a>
-          </li>
-                    <li>
-            <a href="index_admin.php?page=contact_form" class="active">
-              <i class="bi bi-circle"></i><span>Contact Form</span>
-            </a>
-          </li>
-        </ul>
-      </li><!-- End Tables Nav -->
+
 
       <li class="nav-item">
         <a class="nav-link collapsed" data-bs-target="#charts-nav" data-bs-toggle="collapse" href="#">
@@ -480,35 +459,6 @@
 
 
 
-
-
-
-
-
-      <li class="nav-item">
-        <a class="nav-link collapsed" href="index_admin.php?page=london">
-          <i class="bi bi-question-circle"></i>
-          <span></span>
-        </a>
-      </li>
-      <li class="nav-item">
-        <a class="nav-link collapsed" href="index_admin.php?page=london">
-          <i class="bi bi-question-circle"></i>
-          <span>London</span>
-        </a>
-      </li>
-      <li class="nav-item">
-        <a class="nav-link collapsed" href="index_admin.php?page=paris">
-          <i class="bi bi-question-circle"></i>
-          <span>Paris</span>
-        </a>
-      </li>
-      <li class="nav-item">
-        <a class="nav-link collapsed" href="index_admin.php?page=tokyo">
-          <i class="bi bi-question-circle"></i>
-          <span>Tokyo</span>
-        </a>
-      </li>
 
 
 
@@ -590,15 +540,6 @@
                   if (isset($_GET['page'])) {
                     $page = $_GET['page'];
                     switch ($page) {
-                      case 'london':
-                        include 'modules/london.php';
-                        break;
-                      case 'paris':
-                        include 'modules/paris.php';
-                        break;
-                      case 'tokyo':
-                        include 'modules/tokyo.php';
-                        break;
                       case 'registration_form':
                         include 'modules/registration_form.php';
                         break;
